@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
 Functions are a way to reuse code, similar to CSS classes and reusing styling. It allows you to perform logic, like else if statements, call functions, and calculate specific tasks.
 
-Recap:
+Summary:
 
 - A `function` is a reusable piece of code that performs some logic and gives you a result
 - The `return` keyword allows the function to give the result of its computation.

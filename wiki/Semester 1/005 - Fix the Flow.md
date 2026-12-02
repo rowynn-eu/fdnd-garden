@@ -4,7 +4,11 @@
 
 ## Week 1
 
-### Monday
+### Monday - Sprint Planning
+
+dude was there even something worth writing down? i'm not sure! Something about Wireflows and Wireframes again, but I'm already familiar with those concepts.
+
+I think what sucks is that I've already done most UI work in previous sprints, so figuring out what I can make that is presentable as 'evidence' for the endterm is going to be difficult and tedious...
 
 ### Tuesday - CSS DAY: Animations with a bit of JS
 
@@ -127,5 +131,52 @@ function goAgain() {
         againDiv.classList.remove("again")
 
 	}
+}
+```
+
+### Wednesday - UI Events w/ Joost Faber
+
+I learned some cool things today.
+
+Joost Faber was showing a demo on how to make a toggle class script in JS, and did a live demo. It was very low stakes and simple, as it was the following...
+
+```JS
+const b = document.querySelector(button)
+const p = document.querySelector(p)
+
+b.addEventListener("click", t)
+
+function t() {
+    p.classList.toggle("visible")
+}
+```
+
+---
+
+Some things I learned from the workshop that are handy...
+
+- console.log($0) to log the currently selected element
+- anonymous functions
+- arrow functions
+
+> An anonymous function is a function without a function name. Only function expressions can be anonymous, function declarations must have a name:
+
+```JS
+// Anonymous function created as a function expression
+(function () {})
+
+// Anonymous function created as an arrow function
+() => {};
+```
+
+An example showcasing arrow functions.
+
+```JS
+add(a, b) => a + b
+```
+
+```JS
+function add(a, b){
+    return a + b
 }
 ```

@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
 In the previous chapter I learned how to set a variable using `let` (which is also possible with `const`, so that it remeains the same, and cannot be altered, and `var` which is also a way to do it.)
 
-Recap:
+Summary:
 
 - The first time you define a variable, you have to define it with `let`.
 - The next time you use that variable, you should NOT use `let` anymore. Directly use the variable by its name.
@@ -11,7 +11,7 @@ Recap:
 - The + operator adds the 2 numbers on its left and right
 - The * operator multiplies the 2 numbers on its left and right
 
-## Lesson 1 - Basics
+### Basics
 
 > `let` is only for declaration.
 
