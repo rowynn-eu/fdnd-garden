@@ -1,9 +1,14 @@
-### NL: Mijn FDND Digital Garden
-Tijdens mijn studie probeer ik een Digital Garden bij te houden waar ik experimenten, snippets, en gekke dingen probeer te maken. Verder bevat het ook een 'Learning Journal', dat over verschillende onderwerpen gaan. Uiteindelijk kun je ze zelf online zien.
+![](https://github.com/rowynn-eu/fdnd-garden/blob/main/preview1.gif)
 
 ### EN: My Digital Garden
 
-During my studies I'm going to try and maintain a Digital Garden consisting of experiments, snippets, and other crazy things related to web development. It also contains a Learning Journal, that covers a variety of topics. Eventually, you'll be able to read it online.
+Hello! This is my digital garden I'm tending to during my study [FDND](https://fdnd.nl), consisting of experiments, code snippets, and documentation involving my personal growth as a web developer.
+
+### NL: Mijn Digital Garden
+Hallo! Dit is mijn 'Digital Garden', mijn eigen plekje die ik beheer op het internet tijdens mijn studie [FDND](https://fdnd.nl)! Het bevat experimenten, code snippets, en mijn persoonlijke vooruitgang in de vorm van een 'Learning Journal' als web developer.
+
+### EO: Mia 'Cifereca Ĝardeno', la Retĝardeno!!
+Saluton! Jen mia retejo pri la 'cifereca ĝardeno'. Cifereca ĝardenado estas la praktiko prizorgi ciferecan ĝardenon: via persona retejo kun ideojn, kaj notojn, kaj 'programo notojn' aŭ 'kodero'.. Pardonon por la malbona klarigo.
 
 ## Licentie
 
