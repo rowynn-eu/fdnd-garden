@@ -1,4 +1,4 @@
-![](https://github.com/rowynn-eu/fdnd-garden/blob/main/preview1.gif)
+<img src="https://github.com/rowynn-eu/fdnd-garden/blob/main/preview1.gif?raw=true" width="400" alt="Preview of The Digital Garden">
 
 ### EN: My Digital Garden
 
