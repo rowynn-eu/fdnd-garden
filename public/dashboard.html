@@ -15,6 +15,7 @@
         <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 
         <script src="./ai/scripts/claude-sonnet-5.5-sprint-pull.js" defer></script>
+        <script src="./scripts/climateclock-world.js" defer async></script>
 
         <style>
             /* meow */
@@ -67,6 +68,10 @@
                         height: auto;
                     }
                 }
+
+                #climate-clock-style div {
+                    margin-top: 1em;
+                }
             }
         </style>
     </head>
@@ -83,19 +88,20 @@
         <main>
             <section>
                 <h2>garden</h2>
+
                 <ul>
-                    <li class="note-orange"><a href="./history.html">history</a></li>
-                    <li class="note-red"><a href="./cheatsheet.html">cheatSheet</a></li>
-                    <li class="note-green"><a href="./i-love-web.html">weLoveWeb</a></li>
+                    <li class="note-orange"><a href="./history">history</a></li>
+                    <li class="note-red"><a href="./cheatsheet">cheatSheet</a></li>
+                    <li class="note-green"><a href="./i-love-web">weLoveWeb</a></li>
                     <li class="note-yellow"><a href="./wiki/">learningLog</a></li>
-                    <li class="note-blue"><a href="./experiments.html">experiments</a></li>
+                    <li class="note-blue"><a href="./experiments">experiments</a></li>
                 </ul>
             </section>
 
             <section>
                 <h2>bookmarks</h2>
                 <ul>
-                    <li class="note-purple"><a href="./links.html">links</a></li>
+                    <li class="note-purple"><a href="./links">links</a></li>
                     <li class="note-aqua">
                         <a id="year1-sprint" href="https://programma.fdnd.nl/" target="_blank" rel="noopener noreferrer">schedule</a>
                     </li>
@@ -114,13 +120,13 @@
                         <a href="https://adventofcode.com" target="_blank" rel="noopener noreferrer">adventOfCode</a>
                     </li>
                     <li class="note-red">
-                        <a href="https://learnprogramming.online/app.html" target="_blank" rel="noopener noreferrer">learnProgramming</a>
+                        <a href="https://learnprogramming.online/app" target="_blank" rel="noopener noreferrer">learnProgramming</a>
                     </li>
                     <li class="note-yellow">
-                        <a href="https://learnjavascript.online/app.html" target="_blank" rel="noopener noreferrer">learnJavascript</a>
+                        <a href="https://learnjavascript.online/app" target="_blank" rel="noopener noreferrer">learnJavascript</a>
                     </li>
                     <li class="note-blue">
-                        <a href="https://react-tutorial.app/app.html" target="_blank" rel="noopener noreferrer">learnReact</a>
+                        <a href="https://react-tutorial.app/app" target="_blank" rel="noopener noreferrer">learnReact</a>
                     </li>
                     <li class="note-aqua">
                         <a href="https://learntypescript.online/app.htmll" target="_blank" rel="noopener noreferrer">learnTypescript</a>
@@ -130,7 +136,7 @@
         </main>
 
         <footer>
-            <img src="https://cdn.imgchest.com/files/8d38eb2a6de1.gif" alt="">
+            <climate-clock id="climate-clock-style"></climate-clock>
         </footer>
     </body>
 </html>
