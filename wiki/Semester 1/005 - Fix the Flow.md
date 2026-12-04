@@ -180,3 +180,22 @@ function add(a, b){
     return a + b
 }
 ```
+
+---
+
+### Friday
+
+Today was a nerd talk, that was interesting.
+
+I learned that...
+
+- `const` = `constant`
+- functions without a name are called `anonymous functions`
+- functions that are reliant on an event listener are `callback functions`
+- parameters are a kind of `variable`
+- `document` and `classList` are objects. It's what makes JS an object oriented programming language.
+- You can recognize functions by their paranthesis. `()`. They always have them, and JS has a bunch of built in functions, like addEventListener.
+- querySelectorAll is a function that pulls a static NodeList that represents a list of elements.
+- scope = were a variable can be called upon, it can only live inside where it is declared. So, putting it at the root of the js file outside of any function, means all functions within that file can use that variable, but if you declare it inside of a function, or the curly brackets, it can only live inside that 'body' of the function.
+
+> The Element method querySelectorAll() returns a static (not live) NodeList representing a list of elements matching the specified group of selectors which are descendants of the element on which the method was called.
