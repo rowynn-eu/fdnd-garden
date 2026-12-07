@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>event-properties experiment - rowynn.eu</title>
+
+        <link rel="stylesheet" href="../styles/default.css">
+
+        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+        <style>
+            div {
+                height: 300px;
+                aspect-ratio: 1/1;
+                width: auto;
+                background: color-mix(in srgb, var(--red) 60%, transparent 40%);
+                justify-self: center;
+            }
+            .gray-bg {
+                background: var(--gray);
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <hgroup>
+                <h1>event-properties experiment</h1>
+                <p>something about JS</p>
+            </hgroup>
+            <ul>
+                <li><button class="button" type="button">This is a Button</button></li>
+                <li><button class="button" type="button">This is a Button</button></li>
+                <li><button class="button" type="button">This is a Button</button></li>
+                <li><button class="button" type="button">This is a Button</button></li>
+                <li><button class="button" type="button">This is a Button</button></li>
+            </ul>
+
+            <div class="canvas">
+                <h2 class="canvas-log"></h2>
+            </div>
+        </main>
+    </body>
+    <script>
+        const testButtons = document.querySelectorAll("button")
+        const canvasInput = document.querySelector(".canvas")
+        const canvasLog = document.querySelector(".canvas-log")
+
+        testButtons.forEach((testButton) => {
+            testButton.addEventListener("click", (event) => {
+                console.log("EventListener:", event.type)
+                console.log("HTML:", event.target)
+                console.log("Timestamp:", event.timeStamp) // timestamp of
+            })
+        })
+
+        canvasInput.addEventListener("mousemove", (event) => {
+            canvasInput.classList.add("gray-bg")
+            console.log("Cursor X:", event.offsetX) // x coordinate van element
+            console.log("Cursor Y:", event.offsetY) // y coordinate
+            console.log("----------------")
+            canvasLog.textContent = "x: " + event.offsetX + " y: " + event.offsetY
+        })
+
+        canvasInput.addEventListener("mouseleave", (event) => {
+            canvasLog.textContent = "bye.."
+            canvasInput.classList.remove("gray-bg")
+        })
+    </script>
+</html>
