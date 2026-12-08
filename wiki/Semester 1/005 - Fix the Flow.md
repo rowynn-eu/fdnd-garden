@@ -199,3 +199,11 @@ I learned that...
 - scope = were a variable can be called upon, it can only live inside where it is declared. So, putting it at the root of the js file outside of any function, means all functions within that file can use that variable, but if you declare it inside of a function, or the curly brackets, it can only live inside that 'body' of the function.
 
 > The Element method querySelectorAll() returns a static (not live) NodeList representing a list of elements matching the specified group of selectors which are descendants of the element on which the method was called.
+
+## Week 2
+
+### Monday
+
+`console.log(event)` or any othe parameter gives you all the information you could need. i'm pretty sure i learned it last friday too but i forgot about it.
+
+it's golden.
