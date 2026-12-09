@@ -208,4 +208,17 @@ I learned that...
 
 it's golden.
 
-###
+### tuesday
+
+i had an interview with a bunch of students and an introspective conversation about AI use with Sanne. he believes there are plenty of ambitious students here, but i'm not sure. i think a lot of the less ambitious ones will want to team up with them in order to be able to get away with less work.
+
+### Wednesday
+
+change event is waarschijnlijk het best om de setCustomValidity schoon te maken
+setCustomValidity moet je weghalen
+
+- // op de fieldset change event delegation (mdn)(
+- // event delegation zetten op de field event alle events die hier op nbinnen komen wil ik hier opvangen, later uitzoeken waar die klik vandaan komt
+- // krijn zegt het is oud en shitty, en developer unfriendly
+
+another interview today
