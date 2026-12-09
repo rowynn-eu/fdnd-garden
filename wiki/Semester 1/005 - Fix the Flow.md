@@ -207,3 +207,5 @@ I learned that...
 `console.log(event)` or any othe parameter gives you all the information you could need. i'm pretty sure i learned it last friday too but i forgot about it.
 
 it's golden.
+
+###

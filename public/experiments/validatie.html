@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta name="description" content="placeholder content....">
+        <meta name="author" content="rowynn-eu">
+
+        <title>validatie experiment - rowynn.eu</title>
+
+        <link rel="stylesheet" href="../styles/default.css">
+
+        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+        <style>
+            
+            fieldset {
+                container-type: inline-size;
+            }
+            input {
+                position: relative;
+                &::after {
+                    position: absolute;
+                    top: 0em;
+                    left: 8em;
+                }
+            }
+
+           fieldset:valid {
+
+            background-color: color-mix(in srgb, var(--green) 5%, transparent 95%);
+
+            input[type="radio"]:checked:valid::after {
+                content: "✅"
+            }
+
+            ul>li:nth-of-type(1)>label>input[type="checkbox"]:valid::after {
+                content: "✅";
+                top: 0em;
+                left: 6em;
+            }
+
+           }
+
+           fieldset:user-invalid{
+            background-color: color-mix(in srgb, var(--red) 5%, transparent 95%);
+
+            input[type="radio"]:checked:invalid::after {
+                content: "❌"
+            }
+
+
+            ul>li:nth-of-type(1)>label>input[type="checkbox"]:invalid::after {
+                content: "❌";
+                top: 0em;
+                left: 6em;
+            }
+           }
+        </style>
+    </head>
+    <body>
+        <main>
+            <form action="#">
+                <legend>the greatest form that has ever lived</legend>
+                <fieldset>
+                    <legend>pick a color</legend>
+
+                    <ul>
+                        <li><label><input type="radio" name="color" value="green" required></input>green</label></li>
+                        <li><label><input type="radio" name="color" value="pink" required></input>pink</label></li>
+                        <li><label><input type="radio" name="color" value="white" required></input>white</label></li>
+                    </ul>
+                </fieldset>
+
+                <fieldset>
+                    <legend>select fruit</legend>
+                    <ul>
+                        <li><label><input type="checkbox" name="fruit" value="apples" required>apples</label></li>
+                        <li><label><input type="checkbox" name="fruit" value="oranges" required>oranges</label></li>
+                        <li><label><input type="checkbox" name="fruit" value="tomatoes" required>tomatoes</label></li>
+                    </ul>
+                </fieldset>
+
+                <fieldset>
+                    <legend>je moet...</legend>
+                </fieldset>
+                
+                <button type="submit"> submit form</button>
+            </form>
+        </main>
+
+        <script defer>
+            // const d = document
+
+            // const inputRadio = d.querySelector('input[type="radio"]');
+            // const inputCheckbox = d.querySelector('input[type="checkbox"]');
+
+            // inputRadio.addEventListener("invalid", () => inputRadio.setCustomValidity("Je moet een kleur kiezen..."));
+            // inputRadio.addEventListener("valid", () => inputRadio.setCustomValidity(""));
+            // inputCheckbox.addEventListener("invalid", () => inputCheckbox.setCustomValidity("Je moet een vrucht kiezen..."));
+            // inputCheckbox.addEventListener("valid", () => inputCheckbox.setCustomValidity(""));
+
+            // op de fieldset change event delegation (mdn)( 
+            // event delegation zetten op de field event alle events die hier op nbinnen komen wil ik hier opvangen, later uitzoeken waar die klik vandaan komt
+            // krijn zegt het is oud en shitty, en developer unfriendly 
+        </script>
+    </body>
+</html>
