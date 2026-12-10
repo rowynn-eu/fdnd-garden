@@ -208,9 +208,15 @@ I learned that...
 
 it's golden.
 
-### tuesday
+### Tuesday
 
-i had an interview with a bunch of students and an introspective conversation about AI use with Sanne. he believes there are plenty of ambitious students here, but i'm not sure. i think a lot of the less ambitious ones will want to team up with them in order to be able to get away with less work.
+learned how to make cool fake cubes with conic-gradient together with Sanne! :3
+
+```CSS
+background-image: conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0002 0 225deg, #0001 0);
+```
+
+i also had an interview with a bunch of students and an introspective conversation about AI use with Sanne. he believes there are plenty of ambitious students here, but i'm not sure. i think a lot of the less ambitious ones will want to team up with them in order to be able to get away with less work.
 
 ### Wednesday
 
