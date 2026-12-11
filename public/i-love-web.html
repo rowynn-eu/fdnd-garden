@@ -13,7 +13,7 @@
                 main {
                     display: grid;
                     grid-template-columns: 1fr 3fr;
-                    grid-area: 'nav' 'div';
+                    grid-area: "nav" "div";
                     padding-bottom: 1em;
 
                     &:has(article:target) section {
@@ -76,6 +76,7 @@
                     <li><a href="#wlw3">23/10</a></li>
                     <li><a href="#wlw4">20/11</a></li>
                     <li><a href="#wlw4b">02/12</a></li>
+                    <li><a href="#wlw4c">09/12</a></li>
                     <li><a href="#wlw5">11/12</a></li>
                     <li><a href="#wlw6">15/01</a></li>
                     <li><a href="#wlw7">12/02</a></li>
@@ -329,6 +330,50 @@
                             >
                         </li>
                     </ul>
+                </article>
+
+                <article id="wlw4c">
+                    <h2>We &hearts; Web - Inspiration with Niels Leenheer</h2>
+                    <blockquote>CSS is btter than ever!</blockquote>
+                    <p>
+                        Today <a href="https://nielsleenheer.com" target="_blank" rel="noopener noreferrer">Niels Nleenheer</a> was invited
+                        to speak to second year students, just like last time with Merlin.Studio. He walked us through how he developed
+                        <a href="cssdoom.wtf" target="_blank" rel="noopener noreferrer">cssDOOM</a>, a recreation of Doom with CSS (and a
+                        tiny bit of JS where necessary)
+                    </p>
+
+                    <h3>Origins of CSS Doom</h3>
+                    <p>
+                        CSS Doom was something born out of boredom in a hotel room where Niels wanted to challenge himself. Recreating Doom
+                        is a popular hobby activity amongst programmers, because if it has a screen, and it can read code, it. can likely
+                        run DOOM. It's like a benchmark for a given technology.
+                    </p>
+
+                    <p>
+                        Niels says (and i agree), that making DOOM run in the website isn't very difficult. WebGL exists, three.js exists,
+                        and you also have JavaScript where you can create custom objects to do the things you want. so instead, he wondered
+                        if he could do it with CSS.
+                    </p>
+
+                    <p>
+                        This is sometheing he has done before in a different project of his, where he created a functioning
+                        <a href="https://en.wikipedia.org/wiki/Oscilloscope" target="_blank" rel="noopener noreferrer">oscilloscope</a> in
+                        the browser using just CSS, able to record your microphone and uploaded SVGs into audio.
+                    </p>
+
+                    <p>
+                        As an easeter egg, in that project he included an oscillo-scope image of DOOM, which converted the outline of the
+                        current level into a sound.
+                    </p>
+
+                    <h3>How CSS Doom functions</h3>
+                    <blockquote>Develop as much as possible with CSS, and then JS.</blockquote>
+                    <p>
+                        The game is made up of a bunch of DIV's, with a parent div as a 'scene', with the coordinates saved in a JSON file,
+                        and each div being a 3d transform.
+                    </p>
+
+                    <p></p>
                 </article>
 
                 <article id="wlw5">
