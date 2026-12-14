@@ -228,3 +228,16 @@ setCustomValidity moet je weghalen
 - // krijn zegt het is oud en shitty, en developer unfriendly
 
 another interview today
+
+### Week 3
+
+### Monday
+
+I skipped class because I wasn't feeling well. The AI doomspiral is getting to me.
+
+I read the workshop that was scheduled for today and taught by Berat, and I've learned about a few new terms regarding navigation and labels:
+
+- Labels are important and every UI element needs one. (Something I already knew.)
+- There are two types of labels, a 'Straatnaambordje' (streetsign), and a 'Wegwijzer' (Guiding Label)
+- A streetsign label says what it is. Such as 'Search' or 'Menu'. It's a form of feedback.
+- A guiding label shows where you can go towards, such as a greyed out 'Movies & More' button. This is feedforward.
